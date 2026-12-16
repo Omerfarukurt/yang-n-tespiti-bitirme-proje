@@ -1,0 +1,7 @@
+numpy
+scipy
+pillow
+matplotlib
+torch
+torchvision
+optuna
