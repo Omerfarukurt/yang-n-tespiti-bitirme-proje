@@ -38,9 +38,9 @@ Veri setleri farklı kaynaklardan toplanıp birleştirilmiştir. Boyutları nede
 
 **İndirme bağlantıları:**
 
-- `data/` → _[BAĞLANTI EKLE]_
-- `geo_thermal_tiff_celsius/` → _[BAĞLANTI EKLE]_
-- `Multi/` → _[BAĞLANTI EKLE]_
+- `data/` → _[https://drive.google.com/drive/folders/1IdHlQi09bD9_wCr3dTL6JIoyXkYkcJ0y?usp=sharing]_
+- `geo_thermal_tiff_celsius/` → _[https://drive.google.com/drive/folders/1oTSIYzT5dhkVZNnkSb4hQhovhU-UsEur?usp=sharing]_
+- `Multi/` → _[https://drive.google.com/drive/folders/1s9CxL4vk7MdwuBYhow47Y0WlfqfSEEnb?usp=sharing]_
 
 İndirdikten sonra klasörleri proje ana dizinine yerleştirin:
 
